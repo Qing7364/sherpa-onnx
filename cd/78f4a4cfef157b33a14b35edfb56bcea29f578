@@ -1,0 +1,749 @@
+scripts/kokoro/english-tn/example.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-40
+sherpa-onnx/csrc/offline-omnilingual-asr-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 27-32
+sherpa-onnx/csrc/offline-speech-denoiser-gtcrn-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 20-25
+sherpa-onnx/csrc/offline-canary-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 42-47
+sherpa-onnx/c-api/cxx-api.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 507-512,688-689,1321-1323
+sherpa-onnx/csrc/offline-zipformer-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 24-31,36,38,43,45,53-55,61-85
+  s_2e4721e7bd5490::t_4675f71c7deab5 86
+java-api-examples/NonStreamingDecodeFileW2vBertCtc.java
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-50
+sherpa-onnx/csrc/online-nemo-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 20-27,34-53
+  s_2e4721e7bd5490::t_edb2687812e2b1 54
+sherpa-onnx/jni/jni.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 25-32
+sherpa-onnx/python/sherpa_onnx/__init__.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 20
+sherpa-onnx/csrc/kaldi-ivector.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-48
+scripts/piper/en/generate-lexicon-en.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-282
+sherpa-onnx/csrc/text-utils.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 301-303
+sherpa-onnx/csrc/offline-lm-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 27-33,37-40,47-65
+  s_2e4721e7bd5490::t_1b27abf56d859b 66
+sherpa-onnx/csrc/offline-tdnn-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 23-28
+sherpa-onnx/csrc/ascend/offline-whisper-model-ascend.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 12,27-29,31-33,37
+  s_2e4721e7bd5490::t_0497243976359a 38
+wasm/asr/sherpa-onnx-asr.js
+  s_2e4721e7bd5490::t_810591ca2d5b53 78-81,888-906,1433-1438,1562-1564,1569,1698-1700,1722-1723
+sherpa-onnx/csrc/offline-tts-kitten-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 45-50
+sherpa-onnx/csrc/online-speech-denoiser.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 23-28
+scripts/vosk/README.md
+  s_2e4721e7bd5490::t_810591ca2d5b53 252,276,280
+sherpa-onnx/csrc/offline-cohere-transcribe-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 44-49
+sherpa-onnx/csrc/speaker-embedding-extractor.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 8,81-87,92-98
+sherpa-onnx/csrc/offline-tts-frontend.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 71
+sherpa-onnx/csrc/offline-omnilingual-asr-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 19-24,26,33-53
+  s_2e4721e7bd5490::t_70f6139e442602 54
+sherpa-onnx/csrc/offline-qwen3-asr-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 68-73
+scripts/piper/vi/vietnamese-tn/example.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-112
+sherpa-onnx/csrc/offline-diacritization-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 33-38,43,48-50,54-56,63-83
+  s_2e4721e7bd5490::t_32a34537e52b5c 84
+sherpa-onnx/csrc/offline-w2v-bert-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 21-28,35-54
+  s_2e4721e7bd5490::t_a2ec1e3a95e501 55
+sherpa-onnx/csrc/offline-w2v-bert-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 24-29
+sherpa-onnx/csrc/offline-whisper-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 99-105,109,123-124,129,133,135,139,141,154,157,162-164,168,173-175,179,182,189-213,332,359-360,362-365
+sherpa-onnx/csrc/online-transducer-model.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 27,42,92-93,142-143,164-165,189-190,249-250,272-273
+sherpa-onnx/csrc/offline-funasr-nano-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 56-61,66,68,72,77-79,83,88,91,95,98,102,106,110,115,117,121,123,127,129,133,135,142-161
+  s_2e4721e7bd5490::t_317301eaf25d1b 162
+harmony-os/SherpaOnnxHar/sherpa_onnx/src/main/cpp/non-streaming-asr.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 207-222,398,529
+  s_2e4721e7bd5490::t_a3d084ea570ecd 530
+scripts/piper/en/run.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-28
+sherpa-onnx/csrc/offline-recognizer-qwen3-asr-impl-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 7-13,15,18,32-50,475-533
+  s_2e4721e7bd5490::t_023962f574e6fa 26
+  s_2e4721e7bd5490::t_6a287663992e5f 534
+scripts/piper/.gitignore
+  s_2e4721e7bd5490::t_810591ca2d5b53 2
+sherpa-onnx/jni/speaker-embedding-extractor.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 66-68,70,72-77,102-109
+flutter/sherpa_onnx/lib/src/sherpa_onnx_bindings.dart
+  s_2e4721e7bd5490::t_810591ca2d5b53 425-428,586
+sherpa-onnx/csrc/offline-tts-matcha-impl.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 132-137,772,1012
+swift-api-examples/.gitignore
+  s_2e4721e7bd5490::t_810591ca2d5b53 41
+.github/workflows/c-api.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 314-337,1296-1332
+  s_2e4721e7bd5490::t_5400999273a361 1333
+nodejs-examples/test-offline-w2v-bert-ctc.js
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-34
+cmake/kaldi-decoder.cmake
+  s_2e4721e7bd5490::t_810591ca2d5b53 6-7,15-19
+sherpa-onnx/jni/common.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 147
+.github/workflows/generate-lexicon-en.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-54
+sherpa-onnx/csrc/offline-funasr-nano-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 59-64
+sherpa-onnx/csrc/keyword-spotter.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 90-95
+sherpa-onnx/csrc/offline-speech-denoiser-gtcrn-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 19-24,29-31,37-57
+  s_2e4721e7bd5490::t_6d58fdbfeead42 58
+sherpa-onnx/csrc/kaldi-decoder-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-177
+sherpa-onnx/python/sherpa_onnx/offline_recognizer.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 9,1078-1079,1877-1929,1937
+  s_2e4721e7bd5490::t_c2823bf259c67c 1930-1936,1938-1941
+cxx-api-examples/CMakeLists.txt
+  s_2e4721e7bd5490::t_810591ca2d5b53 83-85,162-170,234-241,253,258,305-307
+sherpa-onnx/csrc/offline-diacritization.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 27-32
+sherpa-onnx/csrc/offline-tts-zipvoice-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 41-46,50-52,56,60,62,66,70,72,76,81,83,87,95,97,99,108,110,114,116,120,122,126,128,135-154
+  s_2e4721e7bd5490::t_aea4fa4112bb54 155
+sherpa-onnx/jni/offline-recognizer.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 10,520-528,591-601
+  s_2e4721e7bd5490::t_294bbc6ce5ff26 602
+sherpa-onnx/python/csrc/online-speech-denoiser.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 11,55-57
+sherpa-onnx/csrc/offline-whisper-decoder.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 12
+sherpa-onnx/csrc/offline-speech-denoiser-dpdfnet-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 36-42,47-49,53-56,59,66-86
+  s_2e4721e7bd5490::t_989259c283c1f5 87
+scripts/node-addon-api/lib/types.js
+  s_2e4721e7bd5490::t_810591ca2d5b53 303-307,326
+  s_2e4721e7bd5490::t_39e9efd9447602 302
+sherpa-onnx/python/csrc/offline-speech-denoiser-voxlock-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 68-70
+cxx-api-examples/w2v-bert-ctc-simulate-streaming-alsa-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-249
+.github/scripts/test-python-tts-frontends.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 55,59-60,94-108,115,118,134,137,153,156,168-175
+  s_2e4721e7bd5490::t_5df71bdd455458 176
+sherpa-onnx/csrc/features.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 58-61
+sherpa-onnx/csrc/offline-tts-kokoro-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 44-49,54-56,60,65-67,71,76-78,82,84,86,95,103,110,119-138
+  s_2e4721e7bd5490::t_2d9f2e119f9c09 139
+sherpa-onnx/csrc/online-ctc-fst-decoder-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 10,38-48
+sherpa-onnx/csrc/homophone-replacer.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 46-51,57-59,63,65,73,83-102
+  s_2e4721e7bd5490::t_6a13460cf49f91 103
+sherpa-onnx/python/csrc/offline-speech-denoiser-gtcrn-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 18-20
+sherpa-onnx/csrc/online-t-one-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 20-27,34-53
+  s_2e4721e7bd5490::t_0d68d62a018a64 54
+.github/workflows/export-rumble-2-flash-to-onnx.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-163
+cxx-api-examples/parakeet-tdt-ctc-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 23,39,42,167,241-242
+  s_2e4721e7bd5490::t_3c93a6bd1948d2 243-244
+sherpa-onnx/csrc/offline-paraformer-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 31-40,46,48,56,70,72,80,94,96,104,115,122,124,132,138,150,159,163-186
+  s_2e4721e7bd5490::t_c9a58868625cab 187
+sherpa-onnx/python/csrc/spoken-language-identification.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 50-51,70-71
+sherpa-onnx/csrc/offline-moonshine-model-v2.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 34,50,83-84,139-140,269-297,300
+flutter/sherpa_onnx/lib/src/web/offline_recognizer.dart
+  s_2e4721e7bd5490::t_810591ca2d5b53 201-205
+sherpa-onnx/csrc/offline-speech-denoiser.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 28-41
+sherpa-onnx/csrc/offline-nemo-enc-dec-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 27-34,39-40,45,47,55-57,63-87
+  s_2e4721e7bd5490::t_8eb23a6b5f6964 88
+sherpa-onnx/csrc/offline-qwen3-asr-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 48-53,58,60,64,69,71,75,80,82,86,91,94,98,101,105,109,113,115,119,121,125,127,131,133,140-159
+  s_2e4721e7bd5490::t_1b25b1955889de 160
+sherpa-onnx/csrc/offline-recognizer.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 8,73-84,86,89,94-95,99,103-106,111,113,117,119,121,128,130,132,139-140,144-164,167-175,200-206
+.github/scripts/test-dart.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 153-156
+.github/workflows/aarch64-linux-gnu-static.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 215-222
+pascal-api-examples/non-streaming-asr/run-w2v-bert-ctc.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-44
+sherpa-onnx/csrc/offline-speech-denoiser-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 40-45
+sherpa-onnx/csrc/kaldi-ivector.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-25
+sherpa-onnx/csrc/offline-tts-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 9,33-39,43-44,47-48,51-52,55-56,59-60,63-64,67-68,76-93
+  s_2e4721e7bd5490::t_0faeb80fee4040 94
+sherpa-onnx/csrc/offline-recognizer.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 74-79
+sherpa-onnx/csrc/offline-dolphin-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 19-25,32-51
+  s_2e4721e7bd5490::t_0e9344d9fe6490 52
+python-api-examples/test-offline-tts-kokoro-en-lexicon.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 9,14-16,34,38-42
+.github/scripts/test-rust.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 137-139
+sherpa-onnx/csrc/utils.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 7,12,83-107
+  s_2e4721e7bd5490::t_00d6ef4f1643ee 108
+sherpa-onnx/csrc/online-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 55-61,71-75,80-84,88-90,94-95,99-100,105-110,115-118,123-127,131-132,136-137,141,146-150,154-155,160,164,168,172,176-181,186,190-191,194-195,198-199,202-203,206-207,210-223,226-232
+  s_2e4721e7bd5490::t_424201ed1d3348 233
+sherpa-onnx/python/csrc/offline-speech-denoiser.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 59-61,89-90,98-99
+sherpa-onnx/csrc/online-ctc-fst-decoder-config-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-32
+.gitignore
+  s_2e4721e7bd5490::t_810591ca2d5b53 185-186
+sherpa-onnx/csrc/offline-speech-denoiser.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 27-32
+scripts/vosk/export_onnx.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 82
+sherpa-onnx/csrc/offline-moonshine-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 75-81,84,88,94-95,105,113,124,129,131,135,137,144,146,150,155,157,161,166,168,173,178,184,189,192,200-223
+  s_2e4721e7bd5490::t_d8ff49d74f38f6 224
+scripts/dotnet/OfflineW2vBertCtcModelConfig.cs
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-18
+scripts/vosk/export_torch.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 133
+sherpa-onnx/csrc/offline-tts-supertonic-unicode-processor.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 213-234,286-288,291-292,296-298,300,343
+harmony-os/SherpaOnnxHar/sherpa_onnx/Index.ets
+  s_2e4721e7bd5490::t_810591ca2d5b53 25
+sherpa-onnx/csrc/online-speech-denoiser.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 30-43
+sherpa-onnx/csrc/online-recognizer.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 175-180
+sherpa-onnx/python/csrc/offline-tts-vits-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 35-36
+sherpa-onnx/rust/sherpa-onnx/src/offline_asr.rs
+  s_2e4721e7bd5490::t_810591ca2d5b53 13,395-410,509,578-579
+  s_2e4721e7bd5490::t_accbb2ed7cdc61 580
+cxx-api-examples/zipformer-ctc-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 23,39,42,166,240-241
+  s_2e4721e7bd5490::t_65ecb26d44230a 242-243
+.github/workflows/generate-lexicon-vi.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-56
+rust-api-examples/examples/w2v_bert_ctc.rs
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-103
+sherpa-onnx/csrc/offline-recognizer-whisper-tpl-impl.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 18-20,88-90,92-104,107-112,119,122
+  s_2e4721e7bd5490::t_22758aa7c70f73 123
+sherpa-onnx/csrc/offline-tts-kokoro-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 61-66
+python-api-examples/offline-kaldi-decode-files.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-86
+sherpa-onnx/csrc/offline-sense-voice-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 31-38,43-45,50-53,57,63,65,73-75,81-104
+  s_2e4721e7bd5490::t_bcd6c3eaed929b 105
+sherpa-onnx/csrc/online-transducer-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 49-65,67-82,137-139,141-148,152-154,157-164
+  s_2e4721e7bd5490::t_5a6986811f7492 165
+.github/workflows/cxx-api.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 328-351,1160-1190,1194
+scripts/go/sherpa_onnx.go
+  s_2e4721e7bd5490::t_810591ca2d5b53 516-519,602,746-747,832
+sherpa-onnx/csrc/offline-recognizer-qwen3-asr-impl.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 130-143,472,477-481,488-489,491,896-897
+  s_2e4721e7bd5490::t_3748fb24c57581 473-476
+sherpa-onnx/csrc/offline-tts-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 59-64
+sherpa-onnx/csrc/offline-tts-pocket-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 32-37,42-44,48,53-55,59,64-66,70,75-77,81,86,88,92,97,99,103,108,110,114,117,124-143
+  s_2e4721e7bd5490::t_7f4850bdc85916 144
+sherpa-onnx/csrc/offline-tts-vits-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 55-60
+sherpa-onnx/csrc/online-wenet-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 24-31,35,39,43,48,55-74
+  s_2e4721e7bd5490::t_f4c2a6b02afaac 75
+sherpa-onnx/jni/keyword-spotter.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 95-106
+sherpa-onnx/jni/offline-diacritization.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 68-79
+sherpa-onnx/python/csrc/offline-tts-kitten-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 32-33
+sherpa-onnx/csrc/qnn/offline-whisper-model-qnn.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 12,27-29,31-33,37
+  s_2e4721e7bd5490::t_be4447f3671482 38
+sherpa-onnx/kotlin-api/OfflineRecognizer.kt
+  s_2e4721e7bd5490::t_810591ca2d5b53 119-122,167
+.github/workflows/export-kokoro-english-tn.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-108
+kotlin-api-examples/test_offline_w2v_bert_ctc.kt
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-37
+sherpa-onnx/csrc/kaldi-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-74
+python-api-examples/test-offline-tts-matcha-zh-en-lexicon.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 21,28-30,48-58,67
+sherpa-onnx/csrc/online-transducer-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 30-35
+sherpa-onnx/c-api/c-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 635-637,1092-1095
+sherpa-onnx/csrc/kaldi-model.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-80
+sherpa-onnx/csrc/text-utils-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 175-233
+.github/scripts/go/non-streaming-w2v-bert-ctc-decode-files.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-6
+sherpa-onnx/csrc/offline-speech-denoiser-dpdfnet-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 23-28
+sherpa-onnx/python/csrc/kaldi-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-15
+.github/workflows/aarch64-linux-gnu-shared.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 285-292
+sherpa-onnx/csrc/online-zapformer-transducer-model.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-123
+sherpa-onnx/python/tests/test_offline_tts_callback.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-66
+c-api-examples/offline-tts-piper-vi-c-api.c
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-101
+sherpa-onnx/csrc/offline-recognizer-qwen3-asr-impl.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 33-39,89
+sherpa-onnx/csrc/offline-tts-frontend-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 3,9,20-134
+  s_2e4721e7bd5490::t_343e939a202a94 135
+pascal-api-examples/non-streaming-asr/.gitignore
+  s_2e4721e7bd5490::t_810591ca2d5b53 22
+sherpa-onnx/csrc/online-nemo-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 23-28
+sherpa-onnx/csrc/utils.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 14,254-269
+  s_2e4721e7bd5490::t_30a120ae64335b 270
+sherpa-onnx/csrc/offline-tts-supertonic-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 33-38,42,44,48,52,54,58,62,64,68,72,74,78,82,84,88,92,94,98,102,104,110-130
+  s_2e4721e7bd5490::t_dc0fadab2fde8b 131
+scripts/nemo/GigaAM/export-onnx-rnnt-v4-punct.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-173
+sherpa-onnx/csrc/keyword-spotter.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 102-119,123,127,138,140,145-154,157-173
+  s_2e4721e7bd5490::t_137a7a5f91b63f 174
+sherpa-onnx/csrc/offline-dolphin-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 22-27
+.github/scripts/test-nodejs-addon-npm.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 255-262
+nodejs-addon-examples/test_asr_non_streaming_w2v_bert_ctc.js
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-46
+sherpa-onnx/csrc/offline-tts-kitten-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 32-37,42-44,48,53-55,59,64-66,70,78,80,82,91,95,102-121
+  s_2e4721e7bd5490::t_e019aa27826c1f 122
+sherpa-onnx/csrc/offline-tts-zipvoice-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 54-59
+scripts/kokoro/english-tn/build.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-207
+.github/workflows/windows-arm64.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 333-340
+cxx-api-examples/zipformer-ctc-simulate-streaming-alsa-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 22,40,43,173,242-243
+  s_2e4721e7bd5490::t_93a8d10fd5a56c 244-245
+sherpa-onnx/csrc/offline-wenet-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 23-28
+sherpa-onnx/csrc/offline-fire-red-asr-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 26-31
+cxx-api-examples/parakeet-tdt-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 23,39,42,174,248-249
+  s_2e4721e7bd5490::t_d620356b1d0089 250-251
+sherpa-onnx/csrc/offline-recognizer-kaldi-impl-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-53
+sherpa-onnx/csrc/offline-sense-voice-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 36-41
+sherpa-onnx/csrc/offline-speech-denoiser-voxlock-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 40-46,51,53,57,62,64,71-91
+  s_2e4721e7bd5490::t_b7fc8f14a79fa1 92
+sherpa-onnx/csrc/spoken-language-identification.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 8,41-47,52,54,58,63,65,72-93,126-144,159-165,170-176
+sherpa-onnx/jni/offline-tts.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 473-476,480-486,497-506,548-558
+  s_2e4721e7bd5490::t_70a3112af2a2c4 559
+scripts/piper/vi/vietnamese-tn/build.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-557
+sherpa-onnx/python/csrc/offline-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 11,80-81,122,145,169,194,203-204
+sherpa-onnx/python/csrc/offline-tts-pocket-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 35-36
+scripts/dotnet/OfflineModelConfig.cs
+  s_2e4721e7bd5490::t_810591ca2d5b53 39,82
+.github/scripts/test-kaldi-offline.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-136
+pascal-api-examples/non-streaming-asr/w2v_bert_ctc.pas
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-76
+sherpa-onnx/python/csrc/offline-tts-kokoro-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 36-37
+sherpa-onnx/csrc/offline-speaker-diarization-pyannote-impl.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 264-267
+sherpa-onnx/java-api/src/main/java/com/k2fsa/sherpa/onnx/OfflineW2vBertCtcModelConfig.java
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-30
+sherpa-onnx/python/csrc/offline-tts-supertonic-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 33-34
+sherpa-onnx/csrc/online-zapformer-transducer-model.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-423
+sherpa-onnx/c-api/c-api.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 938-943,1078,1138-1139,1787-1788,2836-2838
+sherpa-onnx/csrc/offline-speech-denoiser-voxlock-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 44-49
+swift-api-examples/w2v-bert-ctc.swift
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-42
+python-api-examples/test-offline-tts-piper-vi-lexicon.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-60
+sherpa-onnx/python/csrc/offline-tts-matcha-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 35-36
+sherpa-onnx/csrc/offline-medasr-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 24-29
+sherpa-onnx/csrc/offline-paraformer-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 36-41
+flutter/sherpa_onnx/lib/src/offline_recognizer_config.dart
+  s_2e4721e7bd5490::t_810591ca2d5b53 195-214,647,750-754,768,790,819
+README.md
+  s_2e4721e7bd5490::t_810591ca2d5b53 365-376,382-387,739-767
+  s_2e4721e7bd5490::t_01393d2ce233ce 768
+swift-api-examples/SherpaOnnx.swift
+  s_2e4721e7bd5490::t_810591ca2d5b53 407-414,634-636,664-665
+sherpa-onnx/python/csrc/offline-speech-denoiser-dpdfnet-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 26-28
+cxx-api-examples/w2v-bert-ctc-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-247
+sherpa-onnx/csrc/kaldi-model-meta-data.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-61
+sherpa-onnx/csrc/online-recognizer.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 134-144,146,151-153,158-159,163,167-170,175,177,181,183,185,192,194,196,203-204,208-227,230-237
+  s_2e4721e7bd5490::t_4fcb75896ac750 238
+sherpa-onnx/python/csrc/offline-speech-denoiser-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 49-51
+sherpa-onnx/python/csrc/kaldi-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-21
+sherpa-onnx/csrc/offline-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 9,52,95,120,133-137
+  s_2e4721e7bd5490::t_5eb511b23aeb59 138
+sherpa-onnx/csrc/online-wenet-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 33-38
+sherpa-onnx/csrc/qnn/offline-whisper-model-qnn.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 27,80-82,85-86,152-153,155,158,183-189,218-219,743-745,752-753
+  s_2e4721e7bd5490::t_05fdb4abc2a76e 754-755
+sherpa-onnx/csrc/offline-transducer-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 56-62,66,80-82,87-88,92,94,98,100,104,106,119,122,124,128,130,134,136,143-166
+  s_2e4721e7bd5490::t_c8c20ad78cd56d 167
+sherpa-onnx/csrc/offline-stream.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 38,40-41,61,63,262-266
+sherpa-onnx/c-api/mainpage.md
+  s_2e4721e7bd5490::t_810591ca2d5b53 129,145
+sherpa-onnx/csrc/offline-tdnn-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 18-24,31-50
+  s_2e4721e7bd5490::t_1e58539c5d7557 51
+.github/workflows/java.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 405-411
+c-api-examples/w2v-bert-ctc-c-api.c
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-73
+cxx-api-examples/w2v-bert-ctc-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-76
+sherpa-onnx/csrc/offline-recognizer-kaldi-impl.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-167
+.github/workflows/npm-addon-linux-x64.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 118-122,169-172
+  s_2e4721e7bd5490::t_a20944fd7aed3d 173
+scripts/qwen3-asr/export_onnx.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-933
+sherpa-onnx/csrc/offline-tts-kitten-impl.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 356-363
+sherpa-onnx/csrc/online-zipformer2-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 24-29
+sherpa-onnx/csrc/offline-diacritization-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 35-40
+sherpa-onnx/csrc/offline-diacritization.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 7-8,33-48
+  s_2e4721e7bd5490::t_744db7c164f48c 49
+.github/workflows/export-vietnamese-tn.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-97
+sherpa-onnx/csrc/online-zipformer2-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 20-25,30,32,39-59
+  s_2e4721e7bd5490::t_5eb29a35425a5f 60
+sherpa-onnx/csrc/CMakeLists.txt
+  s_2e4721e7bd5490::t_810591ca2d5b53 29-32,139,848-850,853,858,870,884
+cxx-api-examples/sense-voice-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 23,39,42,86-87,169,244-245
+  s_2e4721e7bd5490::t_5201206433e8c1 246-247
+sherpa-onnx/csrc/offline-tts-supertonic-unicode-processor.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 38-42,44
+sherpa-onnx/csrc/offline-tts-matcha-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 38-43,48,50,54,59-61,65,72,74,76,85,94-113
+  s_2e4721e7bd5490::t_e096566a36f8e1 114
+cmake/kaldi-hmm-gmm.cmake
+  s_2e4721e7bd5490::t_810591ca2d5b53 6-7,16-20
+sherpa-onnx/csrc/utils-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-53
+sherpa-onnx/csrc/online-paraformer-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 26-31
+sherpa-onnx/csrc/offline-tts-supertonic-unicode-processor-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 91-134
+sherpa-onnx/csrc/kaldi-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-105
+sherpa-onnx/csrc/qwen-asr-tokenizer.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 12,45-46,55
+cxx-api-examples/sense-voice-simulate-streaming-alsa-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 22,40,43,83-84,176,245-246
+  s_2e4721e7bd5490::t_aa6d9d8eea8c91 247-248
+sherpa-onnx/python/csrc/offline-diacritization.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 46-47,60-61
+flutter/sherpa_onnx/lib/src/offline_recognizer.dart
+  s_2e4721e7bd5490::t_810591ca2d5b53 288-290,340
+nodejs-examples/README.md
+  s_2e4721e7bd5490::t_810591ca2d5b53 415-430
+sherpa-onnx/rust/sherpa-onnx/src/tts.rs
+  s_2e4721e7bd5490::t_810591ca2d5b53 447-449
+.github/workflows/windows-x64.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 311-318
+sherpa-onnx/csrc/offline-tts-kokoro-impl.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 334-335
+sherpa-onnx/csrc/offline-fire-red-asr-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 22-27,32,34,38,43,45,52-71
+  s_2e4721e7bd5490::t_8dbf87bc39e451 72
+sherpa-onnx/csrc/kaldi-decoder.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-244
+sherpa-onnx/csrc/text-utils.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1473-1564,1735-1736,1738-1739,1743-1746,1764,1766-1767,1775-1776,1780,1783
+swift-api-examples/run-w2v-bert-ctc.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-43
+sherpa-onnx/csrc/offline-whisper-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 9,77-82,144
+sherpa-onnx/python/sherpa_onnx/online_recognizer.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 588
+sherpa-onnx/csrc/offline-fire-red-asr-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 24-29
+.github/scripts/test-python-asr-offline.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 13-18
+sherpa-onnx/csrc/kaldi-model.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-477
+cxx-api-examples/zipformer-transducer-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 22,38,41,174,248-249
+  s_2e4721e7bd5490::t_43c341de7de406 250-251
+.github/workflows/macos.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 256-263
+.github/scripts/test-dot-net.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 148-150
+java-api-examples/run-non-streaming-decode-file-w2v-bert-ctc.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-17
+sherpa-onnx/csrc/offline-medasr-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 22-28,35-54
+  s_2e4721e7bd5490::t_10baefd5423c21 55
+sherpa-onnx/csrc/offline-fire-red-asr-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 24-29,31,38-58
+  s_2e4721e7bd5490::t_ba91165a1c0e7f 59
+wasm/nodejs/sherpa-onnx-wasm-nodejs.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 25,59-60,184,280-281
+  s_2e4721e7bd5490::t_fd7997f5e2c919 282
+sherpa-onnx/csrc/qwen-asr-tokenizer.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 16,769,850-851,904-911,1009,1019-1020,1132,1149-1150,1259-1260
+  s_2e4721e7bd5490::t_d777a84e13ce06 1261-1262
+.github/workflows/test-go.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 242,283,324,365,406,447,488
+sherpa-onnx/csrc/offline-ctc-fst-decoder-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 10,41-51
+sherpa-onnx/csrc/offline-tts.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 221-227,229,231,238,240,242,249-250,252,256-269,272-278
+  s_2e4721e7bd5490::t_c9616fbdab43ce 279
+sherpa-onnx/csrc/offline-canary-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 32-37,42,44,48,53,55,62-81
+  s_2e4721e7bd5490::t_26af95dca7076a 82
+sherpa-onnx/csrc/kaldi-decoder.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-119
+nodejs-addon-examples/test_asr_non_streaming_w2v_bert_ctc_async.js
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-69
+sherpa-onnx/jni/online-speech-denoiser.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 31-42
+sherpa-onnx/csrc/offline-ctc-fst-decoder-config-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-32
+sherpa-onnx/python/csrc/CMakeLists.txt
+  s_2e4721e7bd5490::t_810591ca2d5b53 12
+dotnet-examples/offline-decode-files/run-w2v-bert-ctc.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-17
+cxx-api-examples/fire-red-asr-ctc-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 23,39,42,167,242-243
+  s_2e4721e7bd5490::t_d2e89a49f2ca5b 244-245
+.github/workflows/linux.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 278-285
+scripts/piper/vi/generate-lexicon-vi.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-216
+sherpa-onnx/csrc/offline-zipformer-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 29-34
+sherpa-onnx/csrc/offline-tts-supertonic-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 50-55
+sherpa-onnx/csrc/offline-moonshine-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 51-56
+sherpa-onnx/jni/spoken-language-identification.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 73-81,83-95,122-129
+sherpa-onnx/csrc/offline-lm-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 43-48
+sherpa-onnx/csrc/offline-whisper-decode-params.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-35
+scripts/nemo/GigaAM/run-rnnt-v4-punct.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-24
+cxx-api-examples/wenet-ctc-simulate-streaming-microphone-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 12-13,22,38,41,85-90,169,244-245
+  s_2e4721e7bd5490::t_47ebdb552276e8 246-247
+sherpa-onnx/csrc/offline-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 21,69-75,85-88,91-92,96,101-103,107,113-120,125-130,135-140,143-144,147-148,151-152,155-156,159-160,163-164,167-169,172-174,177-178,181-182,185-186,189-190,193-194,197-198,201-202,205-206,209-210,213,215,219,223,227-231,236-238,242-246,252-272,296
+sherpa-onnx/csrc/offline-recognizer-impl.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 35,243-246,407,455-463,788
+sherpa-onnx/csrc/offline-transducer-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 31-36
+sherpa-onnx/csrc/offline-zipformer-ctc-model.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 62,97-106,124
+sherpa-onnx/csrc/online-t-one-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 23-28
+.github/workflows/export-nemo-giga-am-to-onnx.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 145,175,261-290,423,441
+dart-api-examples/non-streaming-asr/bin/w2v-bert-ctc.dart
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-54
+sherpa-onnx/csrc/spoken-language-identification-impl.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 34-35,74-75
+sherpa-onnx/jni/offline-speaker-diarization.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 128-130,132,134-139,164-171,263-267,269-292,300-305
+  s_2e4721e7bd5490::t_db820f645a2ca3 306-308
+sherpa-onnx/jni/offline-speech-denoiser.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 32-43
+dotnet-examples/offline-decode-files/Program.cs
+  s_2e4721e7bd5490::t_810591ca2d5b53 99-101,313-315
+  s_2e4721e7bd5490::t_ca3af80ede7ea1 316
+sherpa-onnx/csrc/sherpa-onnx-offline.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 98-104
+sherpa-onnx/csrc/kaldi-ivector-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-166
+.github/workflows/windows-x86.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 303-311
+sherpa-onnx/jni/online-recognizer.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 279-290
+sherpa-onnx/csrc/online-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 85-90
+sherpa-onnx/pascal-api/sherpa_onnx.pas
+  s_2e4721e7bd5490::t_810591ca2d5b53 420-424,552,1105-1107,1193,2215-2220,2378,2389-2390,2510
+  s_2e4721e7bd5490::t_0167458a8369bf 2511
+sherpa-onnx/python/csrc/offline-tts-zipvoice-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 39-40
+sherpa-onnx/rust/sherpa-onnx-sys/src/offline_asr.rs
+  s_2e4721e7bd5490::t_810591ca2d5b53 168-171,203
+  s_2e4721e7bd5490::t_bbc9d5fce202c8 166-167
+sherpa-onnx/csrc/homophone-replacer.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 37-42
+cxx-api-examples/fire-red-asr-ctc-simulate-streaming-alsa-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 22,40,43,173,242-243
+  s_2e4721e7bd5490::t_a6e87b424d45c0 244-245
+rust-api-examples/run-w2v-bert-ctc.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-17
+cxx-api-examples/offline-tts-piper-vi-cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-87
+python-api-examples/test-offline-tts-matcha-en-lexicon.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 21,28-30,48,52-56
+sherpa-onnx/csrc/offline-nemo-enc-dec-ctc-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 25-30
+sherpa-onnx/python/tests/CMakeLists.txt
+  s_2e4721e7bd5490::t_810591ca2d5b53 26
+sherpa-onnx/csrc/ascend/offline-whisper-model-ascend.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 28,88-89,93-94,144-145,147,150,183-190,215-216,693-695,702-703
+  s_2e4721e7bd5490::t_11d06d6eb10ab8 704-705
+scripts/node-addon-api/test/test_worker_reload.js
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-28
+sherpa-onnx/csrc/offline-wenet-ctc-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 21-27,34-53
+  s_2e4721e7bd5490::t_59cc384fb3bfae 54
+sherpa-onnx/csrc/kaldi-model-config-test.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-151
+sherpa-onnx/csrc/offline-speech-denoiser-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 10,30-34,36-37,42-49,61-86
+  s_2e4721e7bd5490::t_564276a0740edd 87
+.github/workflows/npm-addon-linux-aarch64.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 117-121
+c-api-examples/CMakeLists.txt
+  s_2e4721e7bd5490::t_810591ca2d5b53 76-78,167-168
+  s_2e4721e7bd5490::t_744dd7569db802 169
+sherpa-onnx/csrc/offline-tts-frontend.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 166-184,188,201-206,210-213,219-224,229-230,232,234-235
+sherpa-onnx/python/csrc/online-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 102-103
+dart-api-examples/non-streaming-asr/run-w2v-bert-ctc.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-17
+sherpa-onnx/csrc/online-paraformer-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 21-28,32-34,41-60
+  s_2e4721e7bd5490::t_2caaa1a9d991a9 61
+sherpa-onnx/csrc/offline-tts.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 54-59
+java-api-examples/README.md
+  s_2e4721e7bd5490::t_810591ca2d5b53 68
+scripts/qwen3-asr/test_onnx.py
+  s_2e4721e7bd5490::t_810591ca2d5b53 1-66
+sherpa-onnx/java-api/src/main/java/com/k2fsa/sherpa/onnx/OfflineModelConfig.java
+  s_2e4721e7bd5490::t_810591ca2d5b53 23,52,135-138,190,269-270
+  s_2e4721e7bd5490::t_cfe01da8012b5b 271-273
+sherpa-onnx/csrc/offline-tts-vits-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 32-37,42-43,47,52-54,58-60,64,72,81-100
+  s_2e4721e7bd5490::t_bd74524cb580a8 101
+sherpa-onnx/csrc/spoken-language-identification.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 46-52,75-81
+.github/workflows/pascal.yaml
+  s_2e4721e7bd5490::t_810591ca2d5b53 403-406
+sherpa-onnx/python/csrc/offline-tts.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 42-47,68-69
+.github/scripts/test-nodejs-npm.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 210-216
+sherpa-onnx/csrc/offline-tts-pocket-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 47-52
+sherpa-onnx/csrc/offline-tts-matcha-model-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 52-57
+sherpa-onnx/csrc/offline-cohere-transcribe-model-config.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 47-52,57,59,63,68,70,74-75,80,88-108
+  s_2e4721e7bd5490::t_ae6e34325745f1 109
+sherpa-onnx/c-api/cxx-api.cc
+  s_2e4721e7bd5490::t_810591ca2d5b53 384-386
+harmony-os/SherpaOnnxHar/sherpa_onnx/src/main/ets/components/NonStreamingAsr.ets
+  s_2e4721e7bd5490::t_810591ca2d5b53 141-144,207
+.github/scripts/test-swift.sh
+  s_2e4721e7bd5490::t_810591ca2d5b53 108-110
+sherpa-onnx/csrc/online-lm-config.h
+  s_2e4721e7bd5490::t_810591ca2d5b53 39-40
+go-api-examples/non-streaming-w2v-bert-ctc-decode-files/go.mod
+  s_2e4721e7bd5490::t_1fbf91abfd3f13 1-3
+go-api-examples/non-streaming-w2v-bert-ctc-decode-files/main.go
+  s_2e4721e7bd5490::t_0721ddcd46197b 1-44
+go-api-examples/non-streaming-w2v-bert-ctc-decode-files/run.sh
+  s_2e4721e7bd5490::t_fc34d514242b84 1-16
+kotlin-api-examples/run.sh
+  s_2e4721e7bd5490::t_5a4f18782a061b 889-910,1133
+scripts/go/_internal/non-streaming-w2v-bert-ctc-decode-files/go.mod
+  s_2e4721e7bd5490::t_47331756d5b9dc 1-5
+scripts/go/_internal/non-streaming-w2v-bert-ctc-decode-files/main.go
+  s_2e4721e7bd5490::t_1410338b3563cd 1
+scripts/go/_internal/non-streaming-w2v-bert-ctc-decode-files/run.sh
+  s_2e4721e7bd5490::t_c1574ff78c8e1e 1
+scripts/qwen3-asr/run.sh
+  s_2e4721e7bd5490::t_d0a4e3c4c0135b 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "cd78f4a4cfef157b33a14b35edfb56bcea29f578",
+  "prompts": {},
+  "sessions": {
+    "s_2e4721e7bd5490": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20a76-84fc-7093-9f6e-203ade4b989f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "qingpeng <qing.peng@zoom.us>"
+    }
+  }
+}
