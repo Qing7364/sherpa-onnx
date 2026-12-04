@@ -1,0 +1,38 @@
+sherpa-onnx/csrc/offline-recognizer-qwen3-asr-impl-test.cc
+  s_2e4721e7bd5490::t_b89acb0c056532 334
+  s_2e4721e7bd5490::t_b55d3404be3c2a 292-326,329-333,335-344
+  s_2e4721e7bd5490::t_712cf0bac7e059 327-328
+scripts/qwen3-asr/test-continuation.py
+  s_2e4721e7bd5490::t_b55d3404be3c2a 67-83,87
+  s_2e4721e7bd5490::t_6280c895ccc5d5 84-86
+sherpa-onnx/csrc/qwen3-asr-simulated-streaming.cc
+  s_2e4721e7bd5490::t_67626d4b2aade4 60-61,65-67,96-97,103,372,378
+scripts/qwen3-asr/simulated-streaming.md
+  s_2e4721e7bd5490::t_67626d4b2aade4 91-93
+sherpa-onnx/csrc/qwen-asr-tokenizer.cc
+  s_2e4721e7bd5490::t_67626d4b2aade4 1263-1269
+scripts/qwen3-asr/test-streaming-cli.py
+  s_2e4721e7bd5490::t_a36c5fe41920c8 14-15,18-64,67-71,73-77,82-87,90,92-94,97-98,100-101,103-107,110
+  s_2e4721e7bd5490::t_b55d3404be3c2a 78-81,88-89,91,95-96
+sherpa-onnx/csrc/sherpa-onnx-qwen3-asr-simulated-streaming.cc
+  s_2e4721e7bd5490::t_712cf0bac7e059 64-65
+  s_2e4721e7bd5490::t_67626d4b2aade4 66,68,70,73-74
+sherpa-onnx/csrc/qwen-asr-tokenizer.h
+  s_2e4721e7bd5490::t_67626d4b2aade4 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "2503d6ae5ff7eec42c342baa7bbbd1071fff9b40",
+  "prompts": {},
+  "sessions": {
+    "s_2e4721e7bd5490": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20a76-84fc-7093-9f6e-203ade4b989f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "qingpeng <qing.peng@zoom.us>"
+    }
+  }
+}
