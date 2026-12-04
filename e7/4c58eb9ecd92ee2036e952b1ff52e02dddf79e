@@ -1,0 +1,40 @@
+sherpa-onnx/csrc/offline-recognizer-qwen3-asr-impl.cc
+  s_2e4721e7bd5490::t_2ef1f85a3d9fa2 123-127,1026,1150
+sherpa-onnx/csrc/qwen3-asr-simulated-streaming.cc
+  s_2e4721e7bd5490::t_2ef1f85a3d9fa2 72-75
+scripts/qwen3-asr/test-continuation.py
+  s_2e4721e7bd5490::t_6754abdde47110 224-225,237-239,249-253
+  s_2e4721e7bd5490::t_2ef1f85a3d9fa2 36-61,64-65,72,74
+  s_2e4721e7bd5490::t_aa8a23ae61ec1b 87,142-143,147-148,223,226-227,233-236,240-248,254-256
+sherpa-onnx/csrc/offline-recognizer-qwen3-asr-impl-test.cc
+  s_2e4721e7bd5490::t_aa8a23ae61ec1b 298-299,318-337
+  s_2e4721e7bd5490::t_f92e6d6c2ece97 14
+  s_2e4721e7bd5490::t_2ef1f85a3d9fa2 342
+  s_0ce51aedfdff75::t_9cac133854baaa 338-339
+sherpa-onnx/csrc/offline-recognizer-qwen3-asr-impl.h
+  s_2e4721e7bd5490::t_2ef1f85a3d9fa2 33-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "e74c58eb9ecd92ee2036e952b1ff52e02dddf79e",
+  "prompts": {},
+  "sessions": {
+    "s_0ce51aedfdff75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ae6-0b61-7891-bbf2-04c875199b67",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "qingpeng <qing.peng@zoom.us>"
+    },
+    "s_2e4721e7bd5490": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20a76-84fc-7093-9f6e-203ade4b989f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "qingpeng <qing.peng@zoom.us>"
+    }
+  }
+}
